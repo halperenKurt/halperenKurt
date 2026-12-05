@@ -51,16 +51,6 @@
 | 🐾 [**Cheemly**](https://www.cheemly.com/tr) | A product built around an agentic architecture: a team of specialised "Moll" agents, each with its own role, plus a live team view showing which agent is working. | TypeScript, Mastra, LLMs |
 | ✋ [**Gesture Recognition**](https://github.com/halperenKurt/gesture-recognition) | Real-time hand gesture recognition from a webcam feed using computer vision and deep learning. | Python, OpenCV, PyTorch |
 
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=halperenKurt&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=halperenKurt&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p>
-
 ---
 
 ## 🌱 Currently
