@@ -48,7 +48,7 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| 🐾 [**Molche**](https://www.cheemly.com/tr) | A product built around an agentic architecture: a team of specialised "Moll" agents, each with its own role, plus a live team view showing which agent is working. | TypeScript, Mastra, LLMs |
+| 🐾 [**Cheemly**](https://www.cheemly.com/tr) | A product built around an agentic architecture: a team of specialised "Moll" agents, each with its own role, plus a live team view showing which agent is working. | TypeScript, Mastra, LLMs |
 | ✋ [**Gesture Recognition**](https://github.com/halperenKurt/gesture-recognition) | Real-time hand gesture recognition from a webcam feed using computer vision and deep learning. | Python, OpenCV, PyTorch |
 
 
