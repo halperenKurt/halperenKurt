@@ -55,7 +55,7 @@
 
 ## 🌱 Currently
 
-- 🔨 Moving **Molche** to a Mastra-based multi-agent architecture
+- 🔨 Moving **Cheemly** to a Mastra-based multi-agent architecture
 - 📚 Strengthening CS fundamentals and building new AI projects step by step
 - 🗣️ Practising English speaking
 - ♟️ Off-screen: chess and table tennis
