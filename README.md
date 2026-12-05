@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Hasan Alperen Kurt 👋</h1>
-<h3 align="center">AI Engineer · Computer Engineering Graduate</h3>
+<h3 align="center">AI Engineer | Agents · RAG · LLM · Computer Vision</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
